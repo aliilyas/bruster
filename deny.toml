@@ -2,7 +2,6 @@
 all-features = true
 
 [advisories]
-git-fetch-with-cli = true
 # GTK3's procedural macros still require this build-time dependency.
 # Scope and removal conditions: docs/dependency-security.md#reviewed-exceptions
 ignore = [
