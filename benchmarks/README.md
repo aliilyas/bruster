@@ -234,6 +234,7 @@ npm install --prefix "$BENCH_DEPS" --save-exact --prefer-online --ignore-scripts
   playwright-core@latest puppeteer-core@latest agent-browser@latest \
   @browserbasehq/stagehand@latest browse@latest @playwright/mcp@latest @modelcontextprotocol/sdk@latest \
   cypress@latest uivision-mcp-bridge@latest rustwright@latest rustwright-mcp@latest biloba@latest
+node "$BENCH_DEPS/node_modules/agent-browser/scripts/postinstall.js"
 chmod +x "$BENCH_DEPS/node_modules/agent-browser/bin/agent-browser-linux-x64"
 node "$BENCH_DEPS/node_modules/playwright-core/cli.js" install --with-deps chromium --no-shell
 node "$BENCH_DEPS/node_modules/playwright-core/cli.js" install chromium-headless-shell

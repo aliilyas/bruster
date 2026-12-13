@@ -113,6 +113,7 @@ jobs:
             @browserbasehq/stagehand@latest browse@latest @playwright/mcp@latest @modelcontextprotocol/sdk@latest \
             cypress@latest uivision-mcp-bridge@latest rustwright@latest rustwright-mcp@latest biloba@latest
           cp "$BENCH_DEPS/package.json" "$BENCH_DEPS/package-lock.json" "$RESULTS/"
+          node "$BENCH_DEPS/node_modules/agent-browser/scripts/postinstall.js"
           chmod +x "$BENCH_DEPS/node_modules/agent-browser/bin/agent-browser-linux-x64"
           node "$BENCH_DEPS/node_modules/playwright-core/cli.js" install --with-deps chromium --no-shell
           node "$BENCH_DEPS/node_modules/playwright-core/cli.js" install chromium-headless-shell

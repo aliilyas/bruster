@@ -150,7 +150,14 @@ test "continues after failures"
 end
 "##,
     );
-    let status = fixture.run(fixture.command().arg("--base-url").arg(common::serve()));
+    let status = fixture.run(
+        fixture
+            .command()
+            .arg("--base-url")
+            .arg(common::serve())
+            .arg("--timeout")
+            .arg("15000"),
+    );
     assert_eq!(status.code(), Some(1));
     let report = fixture.report();
     assert_eq!(report["passed"], 1, "{report:#}");
