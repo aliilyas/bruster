@@ -1,0 +1,1985 @@
+{
+  "schema_version": 2,
+  "context": {
+    "repository": "aliilyas/bruster",
+    "sha": "f44dcda89b3d231e6f2cd7cc637ae8a5047a8ac6",
+    "run_id": 52011243231,
+    "run_number": 107,
+    "run_attempt": 1,
+    "run_url": "https://github.com/aliilyas/bruster/actions/runs/52011243231"
+  },
+  "metadata": {
+    "started_utc": "2026-12-26T21:32:31.920898+00:00",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "os": {
+      "NAME": "Ubuntu",
+      "ID": "ubuntu",
+      "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+      "VERSION_ID": "24.04",
+      "VERSION": "24.04.5 LTS (Noble Numbat)",
+      "VERSION_CODENAME": "noble",
+      "ID_LIKE": "debian",
+      "HOME_URL": "https://www.ubuntu.com/",
+      "SUPPORT_URL": "https://help.ubuntu.com/",
+      "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+      "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+      "UBUNTU_CODENAME": "noble",
+      "LOGO": "ubuntu-logo"
+    },
+    "node": "v26.15.1",
+    "chrome": "Google Chrome for Testing 161.0.8219.4",
+    "headless_shell": "Google Chrome for Testing 161.0.8219.4",
+    "cpu_count": 4,
+    "cpu_model": "AMD EPYC 7763 64-Core Processor",
+    "mem_total_kib": 16367500,
+    "runner_image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_ARCH": "X64"
+    },
+    "session_environment": {
+      "display_set": true,
+      "session_bus_address_set": false,
+      "XDG_CURRENT_DESKTOP": null,
+      "GTK_USE_PORTAL": null,
+      "GTK_MODULES": null,
+      "NO_AT_BRIDGE": null,
+      "BRUSTER_USE_SESSION_BUS": null
+    },
+    "rustc": "rustc 1.101.0 (4fe83d837 2026-12-22)",
+    "gtk": "3.24.41",
+    "webkitgtk": "2.52.6",
+    "tools": [
+      "bruster",
+      "playwright-shell",
+      "playwright",
+      "puppeteer",
+      "agent-browser",
+      "stagehand",
+      "browse",
+      "playwright-mcp",
+      "cypress",
+      "uivision",
+      "rustwright",
+      "rustwright-mcp",
+      "biloba"
+    ],
+    "competitors": {
+      "source": "https://news.ycombinator.com/item?id=49756671",
+      "reviewed": "2026-11-01",
+      "scope": "The linked story and its complete public comment tree, including replies, plus user-requested Rustwright, Rustwright MCP and Biloba. Additional stories are recorded separately from comments on the original thread. This is not a search of every Hacker News submission.",
+      "tools": [
+        {
+          "id": "bruster",
+          "label": "Bruster / WebKitGTK",
+          "github": "https://github.com/aliilyas/bruster",
+          "status": "linux",
+          "notes": "Native JSONL; system WebKitGTK and Xvfb. Reference implementation."
+        },
+        {
+          "id": "playwright-shell",
+          "label": "Playwright / Headless Shell",
+          "github": "https://github.com/microsoft/playwright",
+          "comments": [
+            49756672,
+            49767485
+          ],
+          "package": "playwright-core",
+          "status": "linux",
+          "notes": "Public Playwright API; separate Headless Shell configuration."
+        },
+        {
+          "id": "playwright",
+          "label": "Playwright / full Chrome",
+          "github": "https://github.com/microsoft/playwright",
+          "comments": [
+            49756672,
+            49767485
+          ],
+          "package": "playwright-core",
+          "status": "linux",
+          "notes": "Public Playwright API."
+        },
+        {
+          "id": "puppeteer",
+          "label": "Puppeteer / full Chrome",
+          "github": "https://github.com/puppeteer/puppeteer",
+          "package": "puppeteer-core",
+          "status": "linux",
+          "notes": "Existing baseline; not named in the linked HN thread."
+        },
+        {
+          "id": "agent-browser",
+          "label": "agent-browser / full Chrome",
+          "github": "https://github.com/vercel-labs/agent-browser",
+          "comments": [
+            49763636,
+            49784241
+          ],
+          "package": "agent-browser",
+          "status": "linux",
+          "notes": "Native CLI and persistent daemon; per-command CLI overhead included."
+        },
+        {
+          "id": "stagehand",
+          "label": "Stagehand / full Chrome",
+          "github": "https://github.com/browserbase/stagehand",
+          "comments": [
+            49756672
+          ],
+          "package": "@browserbasehq/stagehand",
+          "status": "linux",
+          "notes": "Local v4 SDK and bundled extension; deterministic Page APIs. No LLM calls, act/extract inference, cloud caching, or token-efficiency claims."
+        },
+        {
+          "id": "browse",
+          "label": "browse.sh / full Chrome",
+          "github": "https://github.com/browserbase/stagehand/tree/main/packages/cli",
+          "comments": [
+            49784241
+          ],
+          "package": "browse",
+          "status": "linux",
+          "notes": "Local browse CLI, Stagehand extension and persistent daemon; per-command Node CLI overhead included. Same monorepo as Stagehand."
+        },
+        {
+          "id": "playwright-mcp",
+          "label": "Playwright MCP / full Chrome",
+          "github": "https://github.com/microsoft/playwright-mcp",
+          "comments": [
+            49756672
+          ],
+          "package": "@playwright/mcp",
+          "adapter_packages": [
+            "@modelcontextprotocol/sdk"
+          ],
+          "status": "linux",
+          "notes": "Actual stdio MCP server and tool calls, including default response snapshots and client/server overhead; navigation explicitly waits for load."
+        },
+        {
+          "id": "sleepyhollow",
+          "label": "SleepyHollow / Apple WebKit",
+          "github": "https://github.com/bensyverson/sleepyhollow",
+          "comments": [
+            49762455,
+            49767052
+          ],
+          "status": "macos-timing",
+          "notes": "Separate same-Mac Bruster/SleepyHollow timing job and artifact. Requires macOS 12+ and WebKit.framework. No Linux/PSS or runtime-footprint estimates; native validation requires the macOS workflow."
+        },
+        {
+          "id": "cypress",
+          "label": "Cypress / Chrome test runner",
+          "github": "https://github.com/cypress-io/cypress",
+          "comments": [
+            49766482,
+            49773778
+          ],
+          "package": "cypress",
+          "status": "linux",
+          "notes": "Real Cypress CLI/spec runner, application iframe, proxy and task IPC; one command per test with test isolation and retries disabled. Runner, bundled Electron runtime and owned Xvfb are counted. Native snapshot is unavailable; shared DOM extraction is measured."
+        },
+        {
+          "id": "uivision",
+          "label": "Ui.Vision MCP / browser extension",
+          "github": "https://github.com/A9T9/RPA",
+          "implementation": "https://github.com/A9T9/RPA/tree/master/mcp",
+          "comments": [
+            49765724
+          ],
+          "package": "uivision-mcp-bridge",
+          "adapter_packages": [
+            "playwright-core",
+            "@modelcontextprotocol/sdk"
+          ],
+          "status": "linux",
+          "notes": "Official browser extension and real MCP bridge in an isolated headless Chrome profile with an open panel. Playwright provisions/closes the browser; measured operations use MCP. Macro-log extraction is chunked to respect transport limits; all calls and default response snapshots are counted. Native snapshots can truncate at 60,000 characters; shared extraction is complete."
+        },
+        {
+          "id": "rustwright",
+          "label": "Rustwright / full Chrome",
+          "github": "https://github.com/Skyvern-AI/rustwright",
+          "stories": [
+            48923788,
+            48932230,
+            49319583
+          ],
+          "package": "rustwright",
+          "status": "linux",
+          "notes": "User-requested addition, verified against separate HN stories identifying Skyvern-AI/rustwright. Public Node SDK over its in-process Rust CDP engine. The experimental Node API lacks a viewport setter: a CDP connection provisions the viewport at startup and remains idle in memory scope. All workload operations use the SDK. Native snapshot is unavailable in the Node SDK."
+        },
+        {
+          "id": "rustwright-mcp",
+          "label": "Rustwright MCP / full Chrome",
+          "github": "https://github.com/Skyvern-AI/rustwright",
+          "implementation": "https://github.com/Skyvern-AI/rustwright/tree/main/mcp",
+          "stories": [
+            48923788,
+            48932230,
+            49319583
+          ],
+          "package": "rustwright-mcp",
+          "adapter_packages": [
+            "@modelcontextprotocol/sdk"
+          ],
+          "status": "linux",
+          "notes": "User confirmed that 'Rust MCP' means Rustwright MCP. Canonical native Rust stdio MCP server, launched directly from its official npm binary package. MCP client/server and automatic snapshots are counted; navigation explicitly waits for load. Native snapshots can truncate; shared extraction is complete. Distinct from the deprecated Python server and luka-loehr/browser-rs."
+        },
+        {
+          "id": "biloba",
+          "label": "Biloba / full Chrome",
+          "github": "https://github.com/onsi/biloba",
+          "stories": [
+            49699819
+          ],
+          "package": "biloba",
+          "status": "linux",
+          "notes": "User-requested addition, verified against its separate Show HN story. Public TypeScript SDK and real bilobad Go daemon over chromedp; a fresh local browser and session per round. Measures serial browser operations, including daemon transport; no Vitest/Ginkgo scheduling or parallel-suite claims. Native accessibility outlines can truncate; shared extraction is complete."
+        }
+      ],
+      "related_mentions": [
+        {
+          "name": "Jev / TypeSafe",
+          "comments": [
+            49768496
+          ],
+          "github": "https://github.com/browserbase/stagehand/pull/2952",
+          "notes": "Typed decision model integrated with Stagehand, not a browser runtime. The verified GitHub link is the integration PR; no standalone Jev browser repository was identified. Requires a model-driven accuracy/cost evaluation."
+        },
+        {
+          "name": "Browserbase",
+          "comments": [
+            49763632,
+            49757218
+          ],
+          "github": "https://github.com/browserbase/sdk-node",
+          "notes": "Hosted browser service; this is its client SDK, not the hosted browser source. Cloud/network latency needs a separate comparison."
+        },
+        {
+          "name": "Codex",
+          "comments": [
+            49756672,
+            49757944
+          ],
+          "github": "https://github.com/openai/codex",
+          "notes": "Coding-agent harness using browser tools, not a browser backend."
+        },
+        {
+          "name": "Claude Code",
+          "comments": [
+            49756672,
+            49757944
+          ],
+          "github": "https://github.com/anthropics/claude-code",
+          "notes": "Coding-agent product repository, not an open-source browser backend."
+        },
+        {
+          "name": "Deep Agents",
+          "comments": [
+            49757944,
+            49757129
+          ],
+          "github": "https://github.com/langchain-ai/deepagents",
+          "notes": "Agent harness; browser tools and model must be specified for an end-to-end task evaluation."
+        },
+        {
+          "name": "Mastra",
+          "comments": [
+            49757944
+          ],
+          "github": "https://github.com/mastra-ai/mastra",
+          "notes": "Agent framework, not a browser runtime."
+        },
+        {
+          "name": "Eve",
+          "comments": [
+            49757944,
+            49757129
+          ],
+          "github": "https://github.com/vercel/eve",
+          "notes": "Vercel agent framework, identified through Stagehand's Eve integration and the eve npm package repository. Uses a browser integration rather than implementing a browser."
+        },
+        {
+          "name": "Fx",
+          "comments": [
+            49757129
+          ],
+          "github": "https://github.com/vercel-labs/fx",
+          "notes": "Coding agent, identified through Stagehand's fx integration and fx.sh's repository link. Uses the Stagehand MCP integration for browser tasks."
+        },
+        {
+          "name": "Astra computer use",
+          "comments": [
+            49756970,
+            49757217
+          ],
+          "github": null,
+          "notes": "Computer-use/model alternative, with no repository linked in the thread. No authoritative standalone browser repository identified; unrelated projects with the same name are not substituted. Requires a specified model and computer-use environment."
+        }
+      ]
+    },
+    "competitors_sha256": "a7ea594c9373720b11a51e597df3e96755af781d64be84256edbe9aa1eca91cc",
+    "packages": {
+      "@browserbasehq/stagehand": "4.5.0",
+      "@modelcontextprotocol/sdk": "1.32.3",
+      "@playwright/mcp": "0.0.88",
+      "agent-browser": "0.45.1",
+      "biloba": "0.29.0",
+      "browse": "0.12.0",
+      "cypress": "16.7.0",
+      "playwright-core": "1.66.1",
+      "puppeteer-core": "26.3.0",
+      "rustwright": "0.3.0",
+      "rustwright-mcp": "0.1.0",
+      "uivision-mcp-bridge": "1.7.20"
+    },
+    "bruster_bytes": 2028928,
+    "bruster_sha256": "57d5546d72a08674c5d7da06ab836bb596f6e8134c896502ca8ba67ac6788883",
+    "chrome_sha256": "845dfc68a3c00704d449ff4073a2ac633603fc02348d841f6130b56bc4e442ee",
+    "headless_shell_sha256": "f97d08df3502f909fdcaec1d608ae12b3e0e9b461aa9414e6335a43aa1c764ad",
+    "rounds": 10,
+    "iterations": 10,
+    "common_extraction_js": "(() => ({\n  title: document.title,\n  elements: Array.from(document.querySelectorAll('h1,h2,h3,p,li,a,input,button,select,textarea'))\n    .filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; })\n    .map(e => ({tag: e.tagName.toLowerCase(),\n      name: (e.getAttribute('aria-label') || e.getAttribute('placeholder') || e.textContent || '').trim(),\n      href: e.getAttribute('href'), value: 'value' in e ? e.value : null}))\n}))()",
+    "harness_sha256": {
+      "bench_compare.py": "fdfe38c0379c3adc28beceee4a8545ee5a79442214d49a4b3c80e03e9a2ce53c",
+      "bench_competitor_driver.mjs": "091a04fe34ced734f2ba96c013ef2a373b668fe83e2a8e410496dcdcc062d9ca",
+      "bench_mcp_driver.mjs": "d970d5f6d40e9055c36c7cbdd8572e17992f9bd245a3ec89d5c57de417f68f48",
+      "bench_cypress_driver.mjs": "c7a795bf4149a7275f13ea7cce10e37439ccc7c6ca7b97480b2e631321498c22",
+      "bench_cypress.config.cjs": "a0442f2fa87bd3f83ea2ef975e0bb6529edda9c735f8a45c25dfbd3473896c25",
+      "bench_cypress.cy.js": "833b3469ecab1bbd443a81c4902899abd0ab1fb8ab58df055d992e1420169bd8",
+      "bench_uivision_driver.mjs": "ed9bc9cdc608532af98994e0276b740c8944d72053c1a7c2355257bacc69195a",
+      "bench_install_uivision.py": "b44f264df9b9ad32e19276105d6d50533cc2943bb235bdb820ee03db30e10741",
+      "bench_rustwright_mcp_driver.mjs": "f78b48216164af7ddca8bad23a0588ad7cecf3a255113add843f425c93451d99",
+      "bench_footprint.py": "f6a70626b3cc160bd115e9a22d5677a990cfb45e48f32918259cd591b3b32ac4",
+      "bench_tools.py": "4dfe872c7dc61eac092c1a7a402c322a0f4e3a3fc9404faff48658a3fea7ac91",
+      "bench_audit.py": "df91d7a203077227c82fc6730033498ea20badaf519c6dd8f6bf10b1c6ae006c"
+    },
+    "package_lock_sha256": "282989abd48bbbd45a93e17c7da52c1101e7e44fc12aa4938eec4b7a4f8e4110",
+    "args": {
+      "bruster": "/home/runner/work/bruster/bruster/target/release/bruster",
+      "node": "/opt/hostedtoolcache/node/26.15.1/x64/bin/node",
+      "chrome": "/home/runner/work/_temp/benchmark-browsers/chromium-1260/chrome-linux64/chrome",
+      "shell": "/home/runner/work/_temp/benchmark-browsers/chromium_headless_shell-1260/chrome-headless-shell-linux64/chrome-headless-shell",
+      "deps": "/home/runner/work/_temp/benchmark-deps",
+      "output": "/home/runner/work/_temp/benchmark-results",
+      "rounds": 10,
+      "iterations": 10,
+      "tools": [
+        "bruster",
+        "playwright-shell",
+        "playwright",
+        "puppeteer",
+        "agent-browser",
+        "stagehand",
+        "browse",
+        "playwright-mcp",
+        "cypress",
+        "uivision",
+        "rustwright",
+        "rustwright-mcp",
+        "biloba"
+      ]
+    },
+    "uivision_extension": {
+      "extension_id": "gcbalfbdmfieckjlnblleoemohcganoc",
+      "version": "10.0.307",
+      "source": "https://clients2.google.com/service/update2/crx?response=redirect&prodversion=161.0.8219.4&acceptformat=crx3&x=id%3Dgcbalfbdmfieckjlnblleoemohcganoc%26uc",
+      "resolved_url": "https://clients2.googleusercontent.com/crx/blobs/AVFY1MMdFak1aA_p-D1tqs9SJe4wa6jtzk2IdwfPH8rLpH6T_z4PS6Ntgp9RGPAbyBXmK1wsZxuJ6CHO7OJZ6U3RCErkKCIiyVFRXjxbTNJeXJwKFbKJWiPR_HbcGxZnZ11vAMZSmuUrBhkqPDiptTn21YepgJ2yslXI1g/GCBALFBDMFIECKJLNBLLEOEMOHCGANOC_10_0_307_0.crx",
+      "crx_sha256": "476b9a8ac874c053091391b8ff791ad7a062a513d297f91747e4d2075dea2e57",
+      "setup_change": "Public CRX key added to manifest to retain the official ID when unpacked",
+      "manifest_sha256": "e0a1bf59928b8bc9a1117aa6c84b0ab8b423f13d4656ec950094487ce53619e3"
+    },
+    "native_artifacts": {
+      "rustwright": {
+        "path": "node_modules/rustwright/rustwright.linux-x64-gnu.node",
+        "bytes": 5585072,
+        "sha256": "26ea8439f6f168fa7e1a68eee970705e1583eda9debf011b8f58bc1c16538131"
+      },
+      "rustwright-mcp": {
+        "path": "node_modules/@skyvernai/rustwright-mcp-linux-x64-gnu/bin/rustwright-mcp",
+        "bytes": 10090120,
+        "sha256": "552f458fe2655807c624f560df6c9643c02a61dda21c00e179c44581af31676d"
+      },
+      "biloba": {
+        "path": "node_modules/biloba-linux-x64/bin/bilobad",
+        "bytes": 10350752,
+        "sha256": "75473d3a6c52cc9bf096b9fd6357f4d47c9648431ad31f3e1e7c0805a251db5b"
+      }
+    },
+    "finished_utc": "2026-12-26T21:59:32.894037+00:00"
+  },
+  "summary": {
+    "bruster": {
+      "startup_ms": {
+        "n": 10,
+        "median": 105.98137650000001,
+        "min": 100.751127,
+        "max": 311.509988
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 118.9731535,
+        "min": 110.136088,
+        "max": 186.504014
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 225.28067449999998,
+        "min": 217.489345,
+        "max": 498.243197
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 6.7796135,
+        "min": 4.763593,
+        "max": 11.701425
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 5.7100565,
+        "min": 3.732269,
+        "max": 7.571392
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 51.498208,
+        "min": 48.05895,
+        "max": 66.683778
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 12.9933215,
+        "min": 5.136443,
+        "max": 23.860832
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 13.653053499999999,
+        "min": 5.702505,
+        "max": 23.368317
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 116.803789,
+        "min": 112.313985,
+        "max": 127.910245
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 23.1883635,
+        "min": 22.697091,
+        "max": 25.366071
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 345.689453125,
+        "min": 339.84375,
+        "max": 348.33984375
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 184.50732421875,
+        "min": 183.1748046875,
+        "max": 185.1923828125
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 39.25390625,
+        "min": 34.576171875,
+        "max": 39.2802734375
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 223.44189453125,
+        "min": 219.01171875,
+        "max": 224.47265625
+      },
+      "process_count": {
+        "n": 10,
+        "median": 3.0,
+        "min": 3,
+        "max": 3
+      },
+      "sessions_with_failures": 0,
+      "fault_probe_failures": {},
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 0,
+      "failures": []
+    },
+    "playwright-shell": {
+      "startup_ms": {
+        "n": 10,
+        "median": 439.8483565,
+        "min": 425.968638,
+        "max": 445.765764
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 18.521484,
+        "min": 14.687031,
+        "max": 24.421905
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 461.1355095,
+        "min": 444.732894,
+        "max": 464.129875
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 13.65802,
+        "min": 8.830619,
+        "max": 17.905573
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 3.709053,
+        "min": 2.427291,
+        "max": 7.811744
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 44.023486000000005,
+        "min": 21.941158,
+        "max": 49.401
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 55.8396685,
+        "min": 32.937576,
+        "max": 94.97878
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 18.333630499999998,
+        "min": 7.67286,
+        "max": 32.646939
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 118.830674,
+        "min": 117.237937,
+        "max": 144.308121
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 46.9720475,
+        "min": 41.159316,
+        "max": 59.311243
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 601.408203125,
+        "min": 599.4140625,
+        "max": 605.0390625
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 318.9541015625,
+        "min": 317.3623046875,
+        "max": 320.654296875
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 318.9541015625,
+        "min": 317.3623046875,
+        "max": 320.654296875
+      },
+      "process_count": {
+        "n": 10,
+        "median": 7.0,
+        "min": 7,
+        "max": 7
+      },
+      "sessions_with_failures": 10,
+      "fault_probe_failures": {
+        "recovery_after_navigation_error": 10
+      },
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 10,
+      "failures": [
+        {
+          "round": 1,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 2,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 3,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 4,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 5,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 6,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 7,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 8,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 9,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 10,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        }
+      ]
+    },
+    "playwright": {
+      "startup_ms": {
+        "n": 10,
+        "median": 594.7519865,
+        "min": 568.361923,
+        "max": 606.648224
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 36.714217,
+        "min": 28.91886,
+        "max": 39.311413
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 628.9734675,
+        "min": 607.508971,
+        "max": 644.464869
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 19.752461,
+        "min": 12.171509,
+        "max": 38.168492
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 6.1416195,
+        "min": 3.36969,
+        "max": 13.859753
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 51.3219155,
+        "min": 28.025555,
+        "max": 54.527886
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 61.41968,
+        "min": 33.756564,
+        "max": 99.60356
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 9.9834645,
+        "min": 7.613397,
+        "max": 37.589121
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 125.1009,
+        "min": 120.919053,
+        "max": 152.794658
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 47.8912,
+        "min": 43.811529,
+        "max": 64.687609
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 1133.69140625,
+        "min": 1124.6953125,
+        "max": 1139.4609375
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 477.990234375,
+        "min": 473.607421875,
+        "max": 480.46875
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 477.990234375,
+        "min": 473.607421875,
+        "max": 480.46875
+      },
+      "process_count": {
+        "n": 10,
+        "median": 12.0,
+        "min": 12,
+        "max": 12
+      },
+      "sessions_with_failures": 10,
+      "fault_probe_failures": {
+        "recovery_after_navigation_error": 10
+      },
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 10,
+      "failures": [
+        {
+          "round": 1,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 2,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 3,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 4,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 5,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 6,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 7,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 8,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 9,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        },
+        {
+          "round": 10,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: page.goto: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"load\"\n\n    at /home/runner/work/bruster/bruster/scripts/bench_competitor_driver.mjs:141:37"
+        }
+      ]
+    },
+    "puppeteer": {
+      "startup_ms": {
+        "n": 10,
+        "median": 412.94671000000005,
+        "min": 397.651308,
+        "max": 430.771089
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 25.341521,
+        "min": 23.216155,
+        "max": 29.929687
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 441.829019,
+        "min": 422.894876,
+        "max": 454.505616
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 20.2187505,
+        "min": 12.496157,
+        "max": 29.740698
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 3.3633635,
+        "min": 1.26454,
+        "max": 8.24451
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 34.613299,
+        "min": 33.12647,
+        "max": 37.632032
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 18.562464499999997,
+        "min": 12.45925,
+        "max": 41.031188
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 20.2106385,
+        "min": 7.008685,
+        "max": 34.462663
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 124.63337250000001,
+        "min": 121.060458,
+        "max": 130.654152
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 79.8167525,
+        "min": 56.155106,
+        "max": 93.790971
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 957.673828125,
+        "min": 955.1640625,
+        "max": 960.83203125
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 408.66796875,
+        "min": 406.5087890625,
+        "max": 410.3203125
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 408.66796875,
+        "min": 406.5087890625,
+        "max": 410.3203125
+      },
+      "process_count": {
+        "n": 10,
+        "median": 11.0,
+        "min": 11,
+        "max": 11
+      },
+      "sessions_with_failures": 0,
+      "fault_probe_failures": {},
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 0,
+      "failures": []
+    },
+    "agent-browser": {
+      "startup_ms": {
+        "n": 10,
+        "median": 515.4085299999999,
+        "min": 469.087296,
+        "max": 572.906891
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 71.2140695,
+        "min": 57.907981,
+        "max": 104.402393
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 586.028538,
+        "min": 552.921336,
+        "max": 636.653904
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 29.148506,
+        "min": 22.763634,
+        "max": 86.86286
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 5.5154225,
+        "min": 3.571284,
+        "max": 36.200274
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 68.66443849999999,
+        "min": 64.052165,
+        "max": 72.343911
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 24.107397,
+        "min": 20.443176,
+        "max": 31.078775
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 11.416509,
+        "min": 10.795236,
+        "max": 14.00266
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 128.5577725,
+        "min": 124.722705,
+        "max": 135.669401
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 65.5501535,
+        "min": 53.277077,
+        "max": 82.488173
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 1570.82421875,
+        "min": 1554.3203125,
+        "max": 1582.5625
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 481.654296875,
+        "min": 479.439453125,
+        "max": 483.044921875
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 481.654296875,
+        "min": 479.439453125,
+        "max": 483.044921875
+      },
+      "process_count": {
+        "n": 10,
+        "median": 16.0,
+        "min": 16,
+        "max": 16
+      },
+      "sessions_with_failures": 0,
+      "fault_probe_failures": {},
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 0,
+      "failures": []
+    },
+    "stagehand": {
+      "startup_ms": {
+        "n": 10,
+        "median": 874.5576490000001,
+        "min": 837.139314,
+        "max": 902.334839
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 52.071298999999996,
+        "min": 47.741802,
+        "max": 61.072624
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 928.390056,
+        "min": 885.121327,
+        "max": 960.002747
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 31.3060945,
+        "min": 20.756778,
+        "max": 40.981706
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 5.8495675,
+        "min": 3.261036,
+        "max": 10.675909
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 75.895135,
+        "min": 34.946723,
+        "max": 82.604018
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 43.50031,
+        "min": 39.375428,
+        "max": 108.380572
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 17.5925815,
+        "min": 16.279104,
+        "max": 62.80092
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 132.680992,
+        "min": 128.258053,
+        "max": 173.977946
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 83.15169800000001,
+        "min": 75.806913,
+        "max": 114.63897
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 1429.119140625,
+        "min": 1411.1796875,
+        "max": 1432.65234375
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 539.09716796875,
+        "min": 533.6943359375,
+        "max": 541.9892578125
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 539.09716796875,
+        "min": 533.6943359375,
+        "max": 541.9892578125
+      },
+      "process_count": {
+        "n": 10,
+        "median": 14.0,
+        "min": 14,
+        "max": 14
+      },
+      "sessions_with_failures": 0,
+      "fault_probe_failures": {},
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 0,
+      "failures": []
+    },
+    "browse": {
+      "startup_ms": {
+        "n": 10,
+        "median": 1877.5934280000001,
+        "min": 1848.134156,
+        "max": 1954.74092
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 409.353934,
+        "min": 402.276557,
+        "max": 419.301838
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 2288.156213,
+        "min": 2250.463862,
+        "max": 2374.093173
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 380.6623615,
+        "min": 370.619117,
+        "max": 397.480888
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 354.609686,
+        "min": 344.251826,
+        "max": 369.670825
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 437.8004715,
+        "min": 421.899554,
+        "max": 468.028755
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 400.859623,
+        "min": 383.171731,
+        "max": 415.747251
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 367.2708795,
+        "min": 358.387151,
+        "max": 385.827388
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 489.21817699999997,
+        "min": 479.646583,
+        "max": 543.912996
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 435.4582705,
+        "min": 424.128837,
+        "max": 450.29136
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 1450.5625,
+        "min": 1434.921875,
+        "max": 1455.765625
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 564.60302734375,
+        "min": 563.14453125,
+        "max": 567.1953125
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 564.60302734375,
+        "min": 563.14453125,
+        "max": 567.1953125
+      },
+      "process_count": {
+        "n": 10,
+        "median": 14.0,
+        "min": 14,
+        "max": 14
+      },
+      "sessions_with_failures": 10,
+      "fault_probe_failures": {
+        "connection_refused": 10
+      },
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 0,
+      "failures": [
+        {
+          "round": 1,
+          "name": "connection_refused",
+          "pass": false,
+          "error": "unexpected success"
+        },
+        {
+          "round": 2,
+          "name": "connection_refused",
+          "pass": false,
+          "error": "unexpected success"
+        },
+        {
+          "round": 3,
+          "name": "connection_refused",
+          "pass": false,
+          "error": "unexpected success"
+        },
+        {
+          "round": 4,
+          "name": "connection_refused",
+          "pass": false,
+          "error": "unexpected success"
+        },
+        {
+          "round": 5,
+          "name": "connection_refused",
+          "pass": false,
+          "error": "unexpected success"
+        },
+        {
+          "round": 6,
+          "name": "connection_refused",
+          "pass": false,
+          "error": "unexpected success"
+        },
+        {
+          "round": 7,
+          "name": "connection_refused",
+          "pass": false,
+          "error": "unexpected success"
+        },
+        {
+          "round": 8,
+          "name": "connection_refused",
+          "pass": false,
+          "error": "unexpected success"
+        },
+        {
+          "round": 9,
+          "name": "connection_refused",
+          "pass": false,
+          "error": "unexpected success"
+        },
+        {
+          "round": 10,
+          "name": "connection_refused",
+          "pass": false,
+          "error": "unexpected success"
+        }
+      ]
+    },
+    "playwright-mcp": {
+      "startup_ms": {
+        "n": 10,
+        "median": 1386.2276594999998,
+        "min": 1369.461269,
+        "max": 1400.044275
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 545.799863,
+        "min": 545.230409,
+        "max": 555.572515
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 1932.695475,
+        "min": 1915.215575,
+        "max": 1947.381403
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 544.351753,
+        "min": 540.505374,
+        "max": 560.354742
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 504.2899535,
+        "min": 502.244352,
+        "max": 506.095161
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 737.419432,
+        "min": 718.010972,
+        "max": 766.980048
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 547.4168635,
+        "min": 540.403679,
+        "max": 563.736095
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 514.9770545,
+        "min": 512.531304,
+        "max": 529.8988
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 652.3876785,
+        "min": 649.141776,
+        "max": 691.01938
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 41.8609195,
+        "min": 38.619786,
+        "max": 48.833524
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 1251.32421875,
+        "min": 1247.28125,
+        "max": 1258.1953125
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 545.79736328125,
+        "min": 543.6123046875,
+        "max": 551.171875
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 545.79736328125,
+        "min": 543.6123046875,
+        "max": 551.171875
+      },
+      "process_count": {
+        "n": 10,
+        "median": 13.0,
+        "min": 13,
+        "max": 13
+      },
+      "sessions_with_failures": 10,
+      "fault_probe_failures": {
+        "recovery_after_navigation_error": 10
+      },
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 10,
+      "failures": [
+        {
+          "round": 1,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: Error: ### Error\nError: browserBackend.callTool: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"domcontentloaded\"\n\n    at call (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:39:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async navigate (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:51:3)\n    at async file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:75:35"
+        },
+        {
+          "round": 2,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: Error: ### Error\nError: browserBackend.callTool: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"domcontentloaded\"\n\n    at call (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:39:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async navigate (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:51:3)\n    at async file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:75:35"
+        },
+        {
+          "round": 3,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: Error: ### Error\nError: browserBackend.callTool: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"domcontentloaded\"\n\n    at call (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:39:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async navigate (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:51:3)\n    at async file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:75:35"
+        },
+        {
+          "round": 4,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: Error: ### Error\nError: browserBackend.callTool: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"domcontentloaded\"\n\n    at call (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:39:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async navigate (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:51:3)\n    at async file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:75:35"
+        },
+        {
+          "round": 5,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: Error: ### Error\nError: browserBackend.callTool: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"domcontentloaded\"\n\n    at call (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:39:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async navigate (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:51:3)\n    at async file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:75:35"
+        },
+        {
+          "round": 6,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: Error: ### Error\nError: browserBackend.callTool: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"domcontentloaded\"\n\n    at call (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:39:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async navigate (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:51:3)\n    at async file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:75:35"
+        },
+        {
+          "round": 7,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: Error: ### Error\nError: browserBackend.callTool: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"domcontentloaded\"\n\n    at call (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:39:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async navigate (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:51:3)\n    at async file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:75:35"
+        },
+        {
+          "round": 8,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: Error: ### Error\nError: browserBackend.callTool: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"domcontentloaded\"\n\n    at call (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:39:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async navigate (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:51:3)\n    at async file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:75:35"
+        },
+        {
+          "round": 9,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: Error: ### Error\nError: browserBackend.callTool: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"domcontentloaded\"\n\n    at call (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:39:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async navigate (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:51:3)\n    at async file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:75:35"
+        },
+        {
+          "round": 10,
+          "name": "recovery_after_navigation_error",
+          "pass": false,
+          "error": "navigate: Error: ### Error\nError: browserBackend.callTool: Navigation to \"http://127.0.0.1:45057/tiny?recovery=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://127.0.0.1:45057/tiny?recovery=1\", waiting until \"domcontentloaded\"\n\n    at call (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:39:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async navigate (file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:51:3)\n    at async file:///home/runner/work/bruster/bruster/scripts/bench_mcp_driver.mjs:75:35"
+        }
+      ]
+    },
+    "cypress": {
+      "startup_ms": {
+        "n": 10,
+        "median": 3595.020331,
+        "min": 3506.285238,
+        "max": 11135.992076
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 123.5614835,
+        "min": 110.923042,
+        "max": 138.652487
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 3718.867941,
+        "min": 3637.929764,
+        "max": 11274.980232
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 64.824194,
+        "min": 42.970491,
+        "max": 106.824626
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 34.775701999999995,
+        "min": 17.729046,
+        "max": 60.469721
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 113.12784149999999,
+        "min": 86.515547,
+        "max": 150.560318
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 73.359,
+        "min": 55.265567,
+        "max": 120.789093
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 53.299976,
+        "min": 42.940506,
+        "max": 124.041945
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 182.6732805,
+        "min": 165.720347,
+        "max": 215.369393
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 366.301259,
+        "min": 298.078792,
+        "max": 450.939654
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 2073.61328125,
+        "min": 2057.953125,
+        "max": 2089.64453125
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 1064.92578125,
+        "min": 1057.3974609375,
+        "max": 1077.0263671875
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 1064.92578125,
+        "min": 1057.3974609375,
+        "max": 1077.0263671875
+      },
+      "process_count": {
+        "n": 10,
+        "median": 19.0,
+        "min": 19,
+        "max": 19
+      },
+      "sessions_with_failures": 0,
+      "fault_probe_failures": {},
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 0,
+      "failures": []
+    },
+    "uivision": {
+      "startup_ms": {
+        "n": 10,
+        "median": 3068.5634755,
+        "min": 2995.963571,
+        "max": 3151.349159
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 2315.1655695,
+        "min": 2271.965027,
+        "max": 2530.888293
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 5442.4633225,
+        "min": 5306.849523,
+        "max": 5575.503608
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 834.662471,
+        "min": 783.620696,
+        "max": 876.467402
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 142.55774,
+        "min": 103.780927,
+        "max": 239.002671
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 844.519279,
+        "min": 817.524087,
+        "max": 908.353771
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 1649.3467934999999,
+        "min": 1538.166702,
+        "max": 1786.627229
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 2184.267179,
+        "min": 1947.930317,
+        "max": 2295.398354
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 839.9058915,
+        "min": 803.822427,
+        "max": 1038.713884
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 1425.1425665000002,
+        "min": 1371.642512,
+        "max": 1506.596542
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 1859.498046875,
+        "min": 1844.265625,
+        "max": 1875.234375
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 767.6298828125,
+        "min": 760.888671875,
+        "max": 776.8935546875
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 767.6298828125,
+        "min": 760.888671875,
+        "max": 776.8935546875
+      },
+      "process_count": {
+        "n": 10,
+        "median": 16.0,
+        "min": 16,
+        "max": 16
+      },
+      "sessions_with_failures": 0,
+      "fault_probe_failures": {},
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 0,
+      "failures": []
+    },
+    "rustwright": {
+      "startup_ms": {
+        "n": 10,
+        "median": 488.670814,
+        "min": 457.037165,
+        "max": 502.889395
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 43.6443115,
+        "min": 34.642291,
+        "max": 49.133228
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 535.5649605000001,
+        "min": 501.813026,
+        "max": 543.320427
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 23.9736595,
+        "min": 19.207642,
+        "max": 30.605313
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 1.8452445,
+        "min": 1.102315,
+        "max": 4.881322
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 52.534508,
+        "min": 49.479279,
+        "max": 56.121716
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 28.462817,
+        "min": 25.049728,
+        "max": 39.061637
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 9.0327825,
+        "min": 7.648578,
+        "max": 12.330444
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 127.2356185,
+        "min": 124.634411,
+        "max": 134.082221
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 31.7882465,
+        "min": 22.461817,
+        "max": 49.547964
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 1445.482421875,
+        "min": 1409.20703125,
+        "max": 1446.75
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 482.84228515625,
+        "min": 478.814453125,
+        "max": 487.3720703125
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 482.84228515625,
+        "min": 478.814453125,
+        "max": 487.3720703125
+      },
+      "process_count": {
+        "n": 10,
+        "median": 15.0,
+        "min": 15,
+        "max": 15
+      },
+      "sessions_with_failures": 0,
+      "fault_probe_failures": {},
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 0,
+      "failures": []
+    },
+    "rustwright-mcp": {
+      "startup_ms": {
+        "n": 10,
+        "median": 525.8266485,
+        "min": 469.840577,
+        "max": 568.726137
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 76.74919700000001,
+        "min": 57.915637,
+        "max": 104.950195
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 604.5972555000001,
+        "min": 564.355635,
+        "max": 638.204842
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 30.299419,
+        "min": 19.801689,
+        "max": 51.545851
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 3.8313565,
+        "min": 2.91322,
+        "max": 13.477052
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 85.74951899999999,
+        "min": 82.639207,
+        "max": 96.405669
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 55.585896500000004,
+        "min": 52.217526,
+        "max": 77.50196
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 28.5904275,
+        "min": 25.770021,
+        "max": 34.620346
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 129.746222,
+        "min": 126.930468,
+        "max": 139.570495
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 33.993954,
+        "min": 22.798715,
+        "max": 51.411229
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 1353.048828125,
+        "min": 1340.4140625,
+        "max": 1361.171875
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 492.3095703125,
+        "min": 491.654296875,
+        "max": 494.4208984375
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 492.3095703125,
+        "min": 491.654296875,
+        "max": 494.4208984375
+      },
+      "process_count": {
+        "n": 10,
+        "median": 15.0,
+        "min": 15,
+        "max": 15
+      },
+      "sessions_with_failures": 0,
+      "fault_probe_failures": {},
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 0,
+      "failures": []
+    },
+    "biloba": {
+      "startup_ms": {
+        "n": 10,
+        "median": 493.9512945,
+        "min": 463.017093,
+        "max": 550.053704
+      },
+      "first_navigation_ms": {
+        "n": 10,
+        "median": 54.85383,
+        "min": 43.87085,
+        "max": 69.166727
+      },
+      "launch_to_first_page_ms": {
+        "n": 10,
+        "median": 550.0906749999999,
+        "min": 508.849259,
+        "max": 604.931741
+      },
+      "tiny_navigation_ms": {
+        "n": 100,
+        "median": 26.945385,
+        "min": 21.305684,
+        "max": 55.619683
+      },
+      "tiny_extract_ms": {
+        "n": 100,
+        "median": 2.0433950000000003,
+        "min": 1.036264,
+        "max": 6.510735
+      },
+      "large_navigation_ms": {
+        "n": 50,
+        "median": 53.1363105,
+        "min": 50.660288,
+        "max": 56.554306
+      },
+      "large_extract_ms": {
+        "n": 50,
+        "median": 20.8236645,
+        "min": 18.300002,
+        "max": 25.040898
+      },
+      "large_extract_json_ms": {
+        "n": 50,
+        "median": 11.618119499999999,
+        "min": 10.38779,
+        "max": 16.164907
+      },
+      "image_navigation_ms": {
+        "n": 30,
+        "median": 126.8769165,
+        "min": 122.89266,
+        "max": 131.567726
+      },
+      "screenshot_ms": {
+        "n": 20,
+        "median": 81.6686155,
+        "min": 65.853681,
+        "max": 106.008584
+      },
+      "rss_mib": {
+        "n": 10,
+        "median": 1577.3515625,
+        "min": 1558.33984375,
+        "max": 1583.328125
+      },
+      "pss_mib": {
+        "n": 10,
+        "median": 529.47509765625,
+        "min": 527.2919921875,
+        "max": 531.271484375
+      },
+      "display_pss_mib": {
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_pss_mib": {
+        "n": 10,
+        "median": 529.47509765625,
+        "min": 527.2919921875,
+        "max": 531.271484375
+      },
+      "process_count": {
+        "n": 10,
+        "median": 17.0,
+        "min": 17,
+        "max": 17
+      },
+      "sessions_with_failures": 0,
+      "fault_probe_failures": {},
+      "lifecycle_failures": {},
+      "recovery_retry_passes": 0,
+      "failures": []
+    }
+  },
+  "footprint": {
+    "units": "uncompressed logical bytes, deduplicated by device/inode",
+    "scope": "tool runtime, selected browser bundle, linked libraries, observed mapped files; Bruster includes WebKit helpers and Xvfb; Node included where required",
+    "limitation": "Installed-file lower bound, not download size or complete OS image; unobserved fonts, plugins and other OS resources may add more. Build tools, package caches and optional video tooling are excluded.",
+    "tool_totals": {
+      "bruster": {
+        "bytes": 428597104,
+        "files": 209
+      },
+      "playwright": {
+        "bytes": 655277789,
+        "files": 548
+      },
+      "playwright-shell": {
+        "bytes": 498754851,
+        "files": 496
+      },
+      "puppeteer": {
+        "bytes": 672544238,
+        "files": 2906
+      },
+      "agent-browser": {
+        "bytes": 515144190,
+        "files": 427
+      },
+      "cypress": {
+        "bytes": 1476740877,
+        "files": 25697
+      },
+      "stagehand": {
+        "bytes": 670997885,
+        "files": 3290
+      },
+      "rustwright": {
+        "bytes": 672011774,
+        "files": 442
+      },
+      "browse": {
+        "bytes": 698062040,
+        "files": 5699
+      },
+      "biloba": {
+        "bytes": 655935294,
+        "files": 491
+      },
+      "playwright-mcp": {
+        "bytes": 692986275,
+        "files": 4418
+      },
+      "uivision": {
+        "bytes": 706279618,
+        "files": 4409
+      },
+      "rustwright-mcp": {
+        "bytes": 673334637,
+        "files": 4113
+      }
+    }
+  }
+}
